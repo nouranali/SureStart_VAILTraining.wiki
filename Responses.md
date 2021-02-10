@@ -12,8 +12,16 @@ I am sure that the program will boost my skills as was demonstrated in the kick-
 
 ## * 9/2/2021: Day 2
 * We had our first standup meeting today's noon, where we got to know each other better me and my team and our mentor, we talked about ourselves and what we study.
-### Day 2 questions: 
+### Day 2 Action Items: 
 1. The difference between supervised and unsupervised learning: 
 in supervised learning, the model is trained on examples that are labeled (both the question and the answer) in a pair of (x,y), so the model learns a function f(x)=y and we feed the model both, algorithms: Classification, regression
 in unsupervised learning, the model is only given examples x without their associated labels y and it learns to find the mapping or the pattern between the examples which give y, approaches: clustering, PCA.
 2. Why it's False that "Scikit-Learn has the power to visualize data without a Graphviz, Pandas, or other data analysis libraries": because scikitlearn is a library for only Machine learning and not plotting data and it's built on top of other python libraries such as NumPy, pandas, and matplotlib so it needs those dependencies to create visualization and can't do this on its own.
+
+***
+## 10/2/2021: Day 3
+### Day 3 Action Items
+1. What are Tensors? A tensor is a generalization of a matrix, a 1D tensor is a vector, a 2 or 3D tensor is a matrix, 0D tensor (a single number) or even higher dimensional structures are tensors, a tensor's dimension is called "rank". A tensor has a dynamical property that makes it special or distinguished from mere matrices, that is if you apply a transformation to entities in the structure in a regular way then the tensor must obey a related transformation rule. a keynote here is any rank-2 tensor can be represented as a matrix, but not every matrix is a rank-2 tensor.
+In ML tensors are used to represent data accurately and easily because data can have very high dimensions and tensors make a convenient representation of data.
+
+2. TensorFlow interactive session allocates resources and holds the actual values of intermediate results and variables and in order to run the actual calculations we need to create a session for the graph, then run that session where the variable's value is calculated and allocated. a variable's value is only valid during a certain session. We can also write our code so that the session closes automatically or we close it manually. TensorFlow sessions are now deprecated in versions>2.0

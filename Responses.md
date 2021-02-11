@@ -25,3 +25,9 @@ in unsupervised learning, the model is only given examples x without their assoc
 In ML tensors are used to represent data accurately and easily because data can have very high dimensions and tensors make a convenient representation of data.
 
 2. TensorFlow interactive session allocates resources and holds the actual values of intermediate results and variables and in order to run the actual calculations we need to create a session for the graph, then run that session where the variable's value is calculated and allocated. a variable's value is only valid during a certain session. We can also write our code so that the session closes automatically or we close it manually. TensorFlow sessions are now deprecated in versions>2.0
+
+***
+## 11/2/2021: Day 4
+you can find the action items [here](https://github.com/nouranali/SureStart_VAILTraining/blob/master/Day4/ActionItems.md)
+
+

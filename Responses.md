@@ -30,4 +30,7 @@ In ML tensors are used to represent data accurately and easily because data can 
 ## 11/2/2021: Day 4
 you can find the action items [here](https://github.com/nouranali/SureStart_VAILTraining/blob/master/Day4/ActionItems.md)
 
+***
+## 12/2/2021: Day 5
+you can find the action items [here](https://github.com/nouranali/SureStart_VAILTraining/blob/master/Day5/sarcasm-detection.ipynb)
 

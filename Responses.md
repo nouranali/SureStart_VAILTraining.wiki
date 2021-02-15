@@ -33,4 +33,6 @@ you can find the action items [here](https://github.com/nouranali/SureStart_VAIL
 ***
 ## 12/2/2021: Day 5
 you can find the action items [here](https://github.com/nouranali/SureStart_VAILTraining/blob/master/Day5/sarcasm-detection.ipynb)
-
+***
+## 15/2/2021: Day 8
+So today I've worked on the MNIST handwritten digits recognition dataset, I applied a simple CNN architecture and submitted the solution on Kaggle, I had much fun. Also we today had our standup meeting and discussed the difficulties that faced us in the previous action items

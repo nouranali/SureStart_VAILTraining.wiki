@@ -35,4 +35,21 @@ you can find the action items [here](https://github.com/nouranali/SureStart_VAIL
 you can find the action items [here](https://github.com/nouranali/SureStart_VAILTraining/blob/master/Day5/sarcasm-detection.ipynb)
 ***
 ## 15/2/2021: Day 8
-So today I've worked on the MNIST handwritten digits recognition dataset, I applied a simple CNN architecture and submitted the solution on Kaggle, I had much fun. Also we today had our standup meeting and discussed the difficulties that faced us in the previous action items
+So today I've worked on the MNIST handwritten digits recognition dataset, I applied a simple CNN architecture and submitted the solution on Kaggle, I had much fun. Also we today had our standup meeting and discussed the difficulties that faced us in the previous action items.
+
+***
+## 15/2/2021: Day 9
+1. In the design of the game the common concepts of ML were utilized in a simple way. 
+Collecting data: this concept was utilized in my selection of accepting/rejecting candidates based on their resumes
+Training the model: building the automated hiring algorithm based on historical data that I collected
+Model deployment: putting the model into production to do my previous task "recruiting people"
+Observing the model: when I was observing the model while recruiting/rejecting people and getting insights and feedback
+model canceling: when I stopped the model from working as it was biased and this included human interaction.
+
+2. I think that Facebook algorithms are biased especially the ones regarding hate speech comments and posts, they let so many hateful comments and posts towards non-majority religions and races pass while they filter other words that are totally fine and mark them as "hate speech".
+This model would be fair if they collect human feedback about the words without just automating the feedback and report operation, use crowdsourcing to validate the data, and not rely only on another ML model.
+I chose this model as I encountered this problem many times and it just hit my mind right now.
+
+3. When Constructing AI projects I avoid biases by making sure that the dataset correctly resembles the real world, if it's not I'd resample it in any way.
+I also rely on domain experts knowledge to make sure that the data isn't biased.
+***
